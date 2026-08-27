@@ -17,3 +17,4 @@ console.log('Tecnologias formatadas:', texto); // "HTML | CSS | JavaScript | Rea
 
 // 💡 Dica: O array guarda os dados. O join() ajuda a transformar esses dados em
 // apresentação textual!
+;

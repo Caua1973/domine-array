@@ -25,3 +25,4 @@ console.log("Números ordenados corretamente:", numeros); // [2, 5, 10, 30]
 // 💡 Dica:
 // "Esse (a, b) => a - b é uma função passada para o sort(). Na próxima aula vamos entender
 // exatamente o que está acontecendo!"
+;
