@@ -38,4 +38,3 @@ const produtos = [
 // slice(2, 5) pega itens dos índices 2, 3 e 4 ("Monitor", "Headset", "Webcam")
 const destaque = produtos.slice(2, 5);
 console.log("Produtos em destaque:", destaque.join(", ")); // "Monitor, Headset, Webcam"
-;

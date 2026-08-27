@@ -55,4 +55,3 @@ console.log("4. Array ordenado:", jogosSelecionados);
 const textoFinal = jogosSelecionados.join(" | ");
 console.log("5. Resultado final formatado:", textoFinal);
 // Saída: "Fortnite | GTA | Valorant"
-;
