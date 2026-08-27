@@ -30,4 +30,3 @@ const novasFrutas = frutas.slice(1, 3);
 
 console.log("Array original (intacto):", frutas);     // ["Maçã", "Banana", "Laranja", "Uva"]
 console.log("Novo array fatiado:", novasFrutas);       // ["Banana", "Laranja"]
-;
